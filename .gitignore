@@ -1,0 +1,27 @@
+# Conteudo baixado (grande e pessoal)
+Acervo_UFMG/
+
+# Sessao do navegador Playwright (contem cookies de autenticacao)
+_pw_profile/
+
+# Cookies e credenciais
+youtube_cookies.txt
+
+# Estado/metadados gerados em execucao
+catalogo.json
+links.csv
+erros.log
+_falhas.json
+_baixados_urls.json
+debug_*.txt
+insp_*.html
+FALTA_*.txt
+
+# Pastas de teste temporarias
+_yt_test*/
+_drv_test*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

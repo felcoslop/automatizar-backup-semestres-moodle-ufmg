@@ -1,0 +1,4 @@
+playwright
+yt-dlp
+yt-dlp-ejs
+gdown
